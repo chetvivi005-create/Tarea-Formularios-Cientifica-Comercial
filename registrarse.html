@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+    <main>
+        <a href="index.html">Regresar</a>
+        <form action="">
+            <label for="">Registrarse</label>
+            <hr>
+            <label for="txtNombres">Nombre (s)</label>
+            <input type="text" name="txtNombres" id="txtNombres">
+            <label for="txtApellidos">Apellido (s)</label>
+            <input type="text" name="txtApellidos" id="txtApellidos">
+            <label for="numTelefono">Telefono</label>
+            <input type="number" name="numTelefono" id="numTelefono" id="numTelefono" max ="19999999" min = "10000000">
+            <label for="dtFechaNacimiento">Fecha de Nacimiento</label>
+            <input type="date" name="dtFechaNacimiento" id="dtFechaNacimiento">
+
+     
+            <fieldset>
+                <legend>Genero</legend>
+                <label for="optGeneroFemenino">Femenino</label>
+                <input type="radio" name="optGenero" id="optGeneroFemenino">
+                <label for="optGeneroMasculino">Masculino</label>
+                <input type="radio" name="optGenero" id="optGeneroMasculino">
+
+            </fieldset>
+            <fieldset id="Intereses">
+                <legend>Intereses</legend>
+                <label for="chkEducacion">Educación</label>
+                <input type="checkbox" name="chkEducacion" id="chkEducacion">
+                <label for="chkDeportes">Deportes</label>
+                <input type="checkbox" name="chkDeportes" id="chkDeportes">
+                <label for="chkArte">Arte</label>
+                <input type="checkbox" name="chkArte" id="chkArte">
+                <label for="chkOcio">Ocio</label>
+                <input type="checkbox" name="chkOcio" id="chkOcio">
+
+            </fieldset>
+            <label for="istNivelAcademico">Nivel Academico</label>
+            <select name="istNivelAcademico" id="istNivelAcademico">
+                <option value="0">Sin estudios</option>
+                <option value="1">Primaria</option>
+                <option value="2">Básicos</option>
+                <option value="3">Diversificado</option>
+                <option value="4">Ténico Universitario</option>
+                <option value="5">Licenciatura</option>
+                <option value="6">Maestria</option>
+                <option value="7">Doctorado</option>
+            </select>
+            <label for="emlCorreo">Correo electronico</label>
+            <input type="email" name="emlCorreo" id="emlCorreo">
+            <button type="button">Registrarse</button>
+
+        </form>
+
+    </main>
+</body>
+</html>

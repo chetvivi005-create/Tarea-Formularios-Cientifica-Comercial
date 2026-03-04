@@ -1,0 +1,39 @@
+h2{
+    text-align: center;
+}
+form {
+    width: 500px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: auto;
+    background-color: #a9e9de
+}
+form input,
+form label,
+form button,
+form select{
+    display: block;
+    margin-bottom: 5px;
+    width: 100%;
+    font-size: 20px;
+    border-radius: 5px;
+}
+fieldset{
+    margin-bottom: 5px;
+    display: flex;
+    
+}
+#pasatiempos{
+    display: grid;
+    grid-template-columns: auto auto auto auto ;
+
+}
+
+#intereses{
+    display: grid;
+    grid-template-columns: auto auto auto auto ;
+
+}
+
+
